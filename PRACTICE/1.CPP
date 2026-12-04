@@ -1,4 +1,4 @@
-// WRITE A C++ PROGRAM FOR SCOPE RESOLITION OPERATOR
+// WRITE A C++ PROGRAM FOR SCOPE RESOLITION OPERATOR.
 #include<iostream>
 using namespace std;
 int x= 10;//global variable
