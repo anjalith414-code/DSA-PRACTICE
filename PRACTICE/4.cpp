@@ -1,4 +1,4 @@
-// write a program for onstructor.
+// write a program for constructor.
 #include<iostream>
 using namespace std;
 class example{
